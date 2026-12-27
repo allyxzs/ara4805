@@ -1,0 +1,10 @@
+name: ara4805
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Creative Sewing Planner — Local creative sewing planner with goals, tasks, deadlines and on-device reminders (ARA 4805, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4805:
+    main: src/main.cr
